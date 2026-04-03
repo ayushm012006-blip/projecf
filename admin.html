@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<script>
+let pass = prompt("Enter Admin Password:");
+if(pass !== "admin123"){
+alert("Wrong Password");
+window.location.href = "index.html";
+}
+</script>
+
+<header>
+<h1>🛡️ Admin Panel</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="register.html">Register</a>
+<a href="search.html">Search</a>
+</nav>
+</header>
+
+<div class="form-box" style="width:80%">
+<h2>All Donors</h2>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Age</th>
+<th>Blood</th>
+<th>City</th>
+<th>Phone</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="adminData"></tbody>
+</table>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
